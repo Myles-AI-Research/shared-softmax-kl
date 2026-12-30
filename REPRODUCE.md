@@ -63,7 +63,7 @@ lake env lean -j2 Shared.lean
 
 Compare all 36 lines with [axioms.txt](axioms.txt) and read [formal scope](FORMAL.md). The recorded run used an existing Mathlib build and fresh source, without any compiled project artifacts.
 
-Rebuild the current LaTeX preprint and its vector figure using [BUILD.md](BUILD.md). The earlier [Typst manuscript](paper.typ) corresponds to the root PDF at [v1.2](https://github.com/Myles-Li/shared-softmax-kl/tree/v1.2).
+Rebuild the current LaTeX preprint and its vector figure using [BUILD.md](BUILD.md). The earlier [Typst manuscript](paper.typ) corresponds to the root PDF at [v1.2](https://github.com/Myles-AI-Research/shared-softmax-kl/tree/v1.2).
 
 ## Inputs and terms
 
