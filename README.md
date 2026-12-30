@@ -4,7 +4,7 @@ A language model has to spread probability over many possible next words. Should
 
 [Main paper](paper.pdf) · [LaTeX](paper.tex) · [Rebuild](BUILD.md) · [Companion paper](companion/paper.pdf) · [LaTeX](companion/paper.tex) · [Rebuild](companion/BUILD.md)
 
-**Version 1.3** gives both papers a consistent JMLR preprint layout and searchable LaTeX sources. The statements, proofs, result numbers, data and Lean coverage are unchanged. The [previous edition](https://github.com/Myles-Li/shared-softmax-kl/tree/v1.2) retains both earlier PDFs.
+**Version 1.3** gives both papers a consistent JMLR preprint layout and searchable LaTeX sources. The statements, proofs, result numbers, data and Lean coverage are unchanged. The [previous edition](https://github.com/Myles-AI-Research/shared-softmax-kl/tree/v1.2) retains both earlier PDFs.
 
 **Companion study · [When does splitting a softmax help?](companion/paper.pdf)**
 
@@ -60,7 +60,7 @@ The paper contains the probabilistic proofs. [Lean](Shared.lean) checks 36 finit
 
 ## Reuse and attribution
 
-Version 1.3 typesets the original v1.1 study and the v1.2 companion. The two paper.typ files are archival sources for the earlier PDFs. See the [companion terms](companion/RIGHTS.md) for the new material. Suggested credit for the original paper is *Sharing or widening a softmax? Forward KL under Gaussian output budgets*, Shared Softmax contributors, version 1.3 (original results v1.1), [original repository](https://github.com/Myles-Li/shared-softmax-kl). Identify modifications and preserve existing notices.
+Version 1.3 typesets the original v1.1 study and the v1.2 companion. The two paper.typ files are archival sources for the earlier PDFs. See the [companion terms](companion/RIGHTS.md) for the new material. Suggested credit for the original paper is *Sharing or widening a softmax? Forward KL under Gaussian output budgets*, Shared Softmax contributors, version 1.3 (original results v1.1), [original repository](https://github.com/Myles-AI-Research/shared-softmax-kl). Identify modifications and preserve existing notices.
 
 * Original Python and Lean sources, configuration and command examples are under the [MIT license](LICENSE). Preserve the notice and permission text. The PDF build and check helpers and the underlying blank skeleton carry their [own MIT notice](STYLE-LICENSE). The [pinned official style](BUILD.md) is obtained separately under its upstream terms.
 * The original article and figures, LaTeX and historical Typst manuscripts, SVG and LaTeX graphics, Markdown prose and original presentation of results are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
