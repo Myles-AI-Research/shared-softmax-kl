@@ -1,5 +1,7 @@
 # Sharing or widening a softmax?
 
+[简体中文](README.zh.md)
+
 A language model has to spread probability over many possible next words. Should it store a wider table of word vectors, or use the same table twice and mix the two predictions?
 
 [Main paper](paper.pdf) · [LaTeX](paper.tex) · [Rebuild](BUILD.md) · [Companion paper](companion/paper.pdf) · [LaTeX](companion/paper.tex) · [Rebuild](companion/BUILD.md)
